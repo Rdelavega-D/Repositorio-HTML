@@ -1,0 +1,87 @@
+body {
+    background-color: bisque;
+}
+
+.title {
+    font-size: 1em;
+    color: cadetblue;
+
+}
+
+.logo {
+    width: 300px;
+    height: 300px;
+
+}
+
+.cards {
+    border: 2px solid black;
+    width: fit-content;
+    padding: 2em 2em 2em 2em;
+    border-radius: 25%;
+    transition: 1s;
+    display: flex;
+    flex-direction: column;
+    gap: 2em;
+    align-items: center;
+}
+
+.cards:hover{
+    background-color: blueviolet;
+}
+
+.botones {
+    border: 2px solid rgb(58, 94, 4);
+    width: fit-content;
+    border-radius: 20%
+    transition: 1s
+
+}
+
+.botones :hover{
+    background-color: aquamarine;
+}
+
+#titulos {
+
+    width: 45vw;
+    margin: auto;
+    padding: 4em;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#principal {
+    font-size: 3em;
+}
+
+#subtitle {
+    font-size: 2em;
+}
+
+#cards-conteiner {
+
+    width: 85vw;
+    margin: auto;
+    margin-top: 1.5em;
+    border-radius: 5%;
+    padding: 2em;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+
+#botones-conteiner {
+    border: 2px solid red;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+    width: 30vw;
+    margin: auto;
+    padding: 1em 1em 1em 1em;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}

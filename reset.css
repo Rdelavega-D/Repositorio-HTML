@@ -1,0 +1,39 @@
+/* reset.css - Estándar */
+ body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  
+}
+
+
+/* Eliminar lista por defecto */
+ol, ul {
+  list-style: none;
+}
+
+h1,h2,h3,h4,h5,h6,p {
+margin: 0;
+padding: 0;
+}
+
+/* Eliminar enlaces con estilos predeterminados */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Eliminar bordes y fondos en imágenes */
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+

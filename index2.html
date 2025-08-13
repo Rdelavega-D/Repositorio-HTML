@@ -3,23 +3,32 @@
    <head>
       <meta charset="UTF-8" />
       <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-      <title>Mi Primer Sitio Web</title>
+      <title>Página web tarea</title>
+      <link rel="stylesheet" type="text/css" href="./estilos.css" />
+      <link rel="stylesheet" href="reset.css">
    </head>
    <body>
 
         <header>
-            <h1>El beneficio del Reiki</h1>
-                <span>HOME</span>
-                <span>CLIMA</span>
-                <span>NOTICIAS</span>
+            <div id="titulos">
+                <h1 class="title" id="principal">El beneficio del Reiki</h1>
+                <h2 class="title"> Rosario de la Vega</h2>
+            </div>
+
+            <div id="botones-conteiner">
+                <span class="botones">HOME</span>
+                <span class="botones">CLIMA</span>
+                <span class="botones">NOTICIAS</span>
+            </div>
+           
         </header>
         
         <main>
-            <h2>Te contamos todos los beneficios que tiene incluir el reiki en tu vida </h2>
+            <h2 class="title" id="subtitle">Te contamos todos los beneficios que tiene incluir el reiki en tu vida </h2>
                 <section>
                     
                     <article>
-                        <h3>
+                        <h3 class="title">
                             ¿Por qué incluir el reiki en tu vida?
                         </h3>
                         <div>
@@ -38,7 +47,7 @@
                     <hr>
 
                     <article>
-                        <h3>Te nombramos 5 beneficios para que incorpores el reiki:</h3>
+                        <h3 class="title">Te nombramos 5 beneficios para que incorpores el reiki:</h3>
 
                         <div>
                             <p>Muchas personas no saben cuales son los beneficios que puede darle practicar el reiki
@@ -59,7 +68,7 @@
                     <hr>
 
                     <article>
-                        <h3>Testimonios reales de personas que tienen como hábito el reiki:</h3>
+                        <h3 class="title">Testimonios reales de personas que tienen como hábito el reiki:</h3>
 
                         <div>
                             <ul>
@@ -79,15 +88,30 @@
 
                 <section>
                     <article>
-                        <h3>¿Sabes cuales son los 7 chakras predominantes?</h3>
+                        <h3 class="title">¿Sabes cuales son los 7 chakras predominantes?</h3>
+                     <div id="cards-conteiner">
+                        <div class="cards">
+                            <h4 class="title"> Chakra Raíz </h4>
+                            <img src="./chakras.jpg" class="logo">
+                        </div>
+                        
+                        <div class="cards">   
+                            <h4 class="title"> Chakra Sacro </h4>
+                            <img src="./chakras2.jpg" class="logo">
+                        </div>
 
-                        <img src="./chakras.jpg">
+                        <div class="cards">
+                            <h4 class="title"> Chakra Plexo solar </h4>
+                            <img src="./chakras3.jpg" class="logo">
+                        </div>
+                     </div>
+
                          <div>
                             <p>Si querés saber mas acerca del reiki completá el Formulario
                                 y nosotros te contactamos!
                             </p>                        
                          </div>
-
+                     
                         <footer>
                          <a href="formulariotarea.html">Formulario de contacto</a>
                         </footer>
